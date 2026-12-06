@@ -490,7 +490,7 @@
     aspect-ratio: 260 / 204;
     padding: 12px;
     border: 1px solid rgba(255, 255, 255, 0.72);
-    background: #f3f2ed;
+    background: transparent;
     transition: transform 0.28s ease;
   }
   .trusted-logo-frame img { width: 100%; height: auto; object-fit: contain; }
