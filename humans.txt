@@ -1,0 +1,18 @@
+/* TEAM */
+Name: Amen Elsayed
+Role: Security Researcher
+Site: https://bedtimexploit.com/
+
+/* PROFILES */
+HackerOne: https://hackerone.com/bedtimexploit
+Bugcrowd: https://bugcrowd.com/bedtimexploit
+GitHub: https://github.com/amenelsayedf
+LinkedIn: https://linkedin.com/in/amenelsayed
+X: https://x.com/amenelsayed_
+Medium: https://medium.com/@bedtimexploit
+
+/* SITE */
+Standards: HTML5, CSS3
+Components: Space Grotesk, JetBrains Mono
+Software: hand-written
+Updated: 2026-12-05

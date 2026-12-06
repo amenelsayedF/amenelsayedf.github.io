@@ -1,0 +1,19 @@
+# Amen Elsayed
+
+> Security researcher working on identity, access control, and application logic.
+
+## Pages
+- [Home](https://bedtimexploit.com/): portfolio, focus, and selected writeups
+- [About](https://bedtimexploit.com/about.html): background and how a job runs
+- [Writeups](https://bedtimexploit.com/writeups.html): public research
+
+## Profiles
+- HackerOne: https://hackerone.com/bedtimexploit
+- Bugcrowd: https://bugcrowd.com/bedtimexploit
+- GitHub: https://github.com/amenelsayedf
+- LinkedIn: https://linkedin.com/in/amenelsayed
+- X: https://x.com/amenelsayed_
+- Medium: https://medium.com/@bedtimexploit
+
+## Contact
+https://bedtimexploit.com/#contact

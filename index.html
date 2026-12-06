@@ -1,77 +1,508 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amen Elsayed | Security Researcher | أمين السيد</title>
-    <meta name="description" content="Amen Elsayed (أمين السيد) is a specialized security researcher and bug bounty hunter. Known for critical vulnerabilities in application logic and identity management.">
-    <meta name="keywords" content="Amen Elsayed, أمين السيد, Security Researcher, Bug Bounty Hunter, Application Security, Logic Flaws, Account Takeover, Unicode Collision ATO">
-    
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Knowledge Graph Injection (Advanced Schema.org) -->
-    <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amen Elsayed | Security Researcher</title>
+<meta name="description" content="Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.">
+<meta name="author" content="Amen Elsayed">
+<meta name="application-name" content="Amen Elsayed">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#060708">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://bedtimexploit.com/">
+<link rel="me" href="https://hackerone.com/bedtimexploit">
+<link rel="me" href="https://bugcrowd.com/bedtimexploit">
+<link rel="me" href="https://github.com/amenelsayedf">
+<link rel="me" href="https://linkedin.com/in/amenelsayed">
+<link rel="me" href="https://x.com/amenelsayed_">
+<link rel="me" href="https://medium.com/@bedtimexploit">
+<link rel="alternate" type="application/rss+xml" title="Amen Elsayed on Medium" href="https://medium.com/feed/@bedtimexploit">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amen Elsayed">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Amen Elsayed | Security Researcher">
+<meta property="og:description" content="Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.">
+<meta property="og:url" content="https://bedtimexploit.com/">
+<meta property="og:image" content="https://bedtimexploit.com/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Amen Elsayed, security researcher">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amen Elsayed | Security Researcher">
+<meta name="twitter:description" content="Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.">
+<meta name="twitter:image" content="https://bedtimexploit.com/og-image.png">
+<meta name="twitter:image:alt" content="Amen Elsayed, security researcher">
+<meta name="twitter:creator" content="@amenelsayed_">
+<meta name="twitter:site" content="@amenelsayed_">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "Person",
-      "@id": "https://amenelsayedf.github.io/#person",
+      "@id": "https://bedtimexploit.com/#person",
       "name": "Amen Elsayed",
-      "alternateName": ["أمين السيد", "amenelsayed"],
-      "url": "https://amenelsayedf.github.io/",
-      "jobTitle": "Security Researcher",
-      "hasOccupation": {
-        "@type": "Occupation",
-        "name": "Security Researcher",
-        "occupationLocation": {
-            "@type": "City",
-            "name": "Global"
-        }
-      },
-      "knowsAbout": [
-        "Web Application Security",
-        "Bug Bounty Hunting",
-        "Identity Management Vulnerabilities",
-        "Unicode Collision Attacks",
-        "Application Logic Flaws"
+      "alternateName": [
+        "amenelsayed",
+        "bedtimexploit"
       ],
-      "description": "Amen Elsayed is a security researcher specializing in critical logic flaws and identity management vulnerabilities. He is the author of research on Unicode Collision for Account Takeovers.",
+      "url": "https://bedtimexploit.com/",
+      "image": "https://bedtimexploit.com/og-image.png",
+      "jobTitle": "Security Researcher",
+      "description": "Amen Elsayed is a security researcher focused on identity, access control, and application logic.",
+      "knowsAbout": [
+        "Application Security",
+        "Identity and Access Control",
+        "Application Logic Flaws",
+        "API Security",
+        "Account Takeover Research"
+      ],
       "sameAs": [
         "https://hackerone.com/bedtimexploit",
-        "https://github.com/amenelsayed",
+        "https://bugcrowd.com/bedtimexploit",
+        "https://github.com/amenelsayedf",
         "https://linkedin.com/in/amenelsayed",
-        "https://medium.com/@bedtimexploit",
-        "https://x.com/amenelsayed_"
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://amenelsayedf.github.io/"
+        "https://x.com/amenelsayed_",
+        "https://medium.com/@bedtimexploit"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://bedtimexploit.com/#website",
+      "url": "https://bedtimexploit.com/",
+      "name": "Amen Elsayed",
+      "description": "Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://bedtimexploit.com/#person"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bedtimexploit.com/#webpage",
+      "url": "https://bedtimexploit.com/",
+      "name": "Amen Elsayed | Security Researcher",
+      "description": "Amen Elsayed is a security researcher working on identity, access control, and application logic. Public writeups and contact.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://bedtimexploit.com/#website"
+      },
+      "primaryImageOfPage": "https://bedtimexploit.com/og-image.png",
+      "about": {
+        "@id": "https://bedtimexploit.com/#person"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://bedtimexploit.com/#writeups",
+      "name": "Selected writeups",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "BlogPosting",
+            "@id": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
+            "headline": "Zero-Click ATO: How a Single Accent Mark Led to Account Takeovers",
+            "url": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
+            "description": "One accent mark. Two accounts merged. Me, sitting in the second one. The email parser had opinions.",
+            "datePublished": "2026-05-05T11:11:00Z",
+            "author": {
+              "@id": "https://bedtimexploit.com/#person"
+            },
+            "publisher": {
+              "@id": "https://bedtimexploit.com/#person"
+            },
+            "image": "https://bedtimexploit.com/og-image.png",
+            "isPartOf": {
+              "@id": "https://bedtimexploit.com/#website"
+            },
+            "mainEntityOfPage": "https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448",
+            "keywords": [
+              "account takeover",
+              "security research",
+              "application security"
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "BlogPosting",
+            "@id": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
+            "headline": "Logic Over Locks: How I Unlocked Premium Features on a Free Account",
+            "url": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
+            "description": "Didn't pick a lock. Told the API I was on the paid plan. It believed me.",
+            "datePublished": "2026-03-23T22:06:19Z",
+            "author": {
+              "@id": "https://bedtimexploit.com/#person"
+            },
+            "publisher": {
+              "@id": "https://bedtimexploit.com/#person"
+            },
+            "image": "https://bedtimexploit.com/og-image.png",
+            "isPartOf": {
+              "@id": "https://bedtimexploit.com/#website"
+            },
+            "mainEntityOfPage": "https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5",
+            "keywords": [
+              "business logic",
+              "security research",
+              "application security"
+            ]
+          }
+        }
+      ]
     }
-    </script>
+  ]
+}
+</script>
 </head>
 <body>
-    <header>
+<a class="skip" href="#main">Skip to content</a>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></symbol>
+  <symbol id="i-fingerprint" viewBox="0 0 24 24"><path d="M12 4a8 8 0 00-8 8M12 4a8 8 0 018 8M8 12a4 4 0 018 0v3M12 12v5M6 20a10 10 0 01-2-6M18 20a10 10 0 002-6"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 007 0l2-2a5 5 0 00-7-7l-1 1"/><path d="M14 11a5 5 0 00-7 0l-2 2a5 5 0 007 7l1-1"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5M3 17l9 5 9-5"/></symbol>
+  <symbol id="i-bug" viewBox="0 0 24 24"><path d="M8 8a4 4 0 118 0v6a4 4 0 11-8 0V8z"/><path d="M12 4v2M4 9h3M17 9h3M4 14h3M17 14h3M6 19l2-2M18 19l-2-2M12 8v8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4M6 10l6-6 6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.6 18.3 4.9 18.3 4.9c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.4L6.2 22H3l7.3-8.4L1 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L6.3 3.8H4.5L17.8 20z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4h7a3 3 0 013 3v13a3 3 0 00-3-3H4V4z"/><path d="M20 4h-3a3 3 0 00-3 3v13a3 3 0 013-3h3V4z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol>
+</svg>
+<div id="progress" aria-hidden="true"></div>
+<div id="cursorGlow" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Amen Elsayed, home">
+      <span class="brand-mark">AE</span>
+      <span class="brand-text"><b>Amen Elsayed</b><small>security researcher</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#about">about</a>
+      <a href="#work">work</a>
+      <a href="#companies">companies</a>
+      <a href="#process">process</a>
+      <a href="#contact">contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">get in touch</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+    </button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#about">about</a>
+    <a href="#work">work</a>
+    <a href="#companies">companies</a>
+    <a href="#process">process</a>
+    <a href="#contact">contact</a>
+  </nav>
+</div>
+<main id="main">
+
+  <section class="hero" id="top">
+    <canvas id="rain" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="status"><span class="dot"></span> open to private programs</span>
         <h1>Amen Elsayed</h1>
-        <div class="role">Security Researcher / Bug Bounty Hunter</div>
-        <nav>
-            <a href="index.html" class="active">Home</a>
-            <a href="about.html">About</a>
-            <a href="writeups.html">Writeups</a>
-        </nav>
-    </header>
-
-    <section id="home">
-        <p>Amen Elsayed is an independent security researcher focused on application logic and identity vulnerabilities.</p>
-        <a href="https://hackerone.com/amenelsayed" class="h1-highlight" target="_blank">View HackerOne Profile</a>
-    </section>
-
-    <section id="links">
-        <h2>Connect</h2>
-        <div class="links">
-            <a href="https://github.com/amenelsayedf" target="_blank">GitHub</a>
-            <a href="https://linkedin.com/in/amenelsayed" target="_blank">LinkedIn</a>
+        <div class="hero-role">
+          <span class="slash" aria-hidden="true">//</span>
+          <span id="typed" aria-hidden="true">auth and access</span><span class="caret" aria-hidden="true"></span>
         </div>
-    </section>
+        <p class="hero-copy">
+          I break the part of an app that decides who you are. The trust checks between a user
+          and everything they can reach. When one of them quietly says yes when it should say no,
+          <b>I find it, prove it, and write it up so your devs can fix it.</b>
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#work">
+            read the writeups
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+          <a class="btn" href="https://hackerone.com/bedtimexploit" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+            hackerone
+          </a>
+          <a class="btn" href="https://medium.com/@bedtimexploit" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>
+            medium
+          </a>
+        </div>
+      </div>
+
+      <aside class="terminal" aria-label="Terminal">
+        <div class="terminal-bar"><i></i><i></i><i></i><span>bedtim@exploit</span></div>
+        <div class="terminal-body">
+          <div class="term-row"><span class="prompt">$</span> <span class="cmd">whoami</span></div>
+          <div class="term-out hot">amen.elsayed</div>
+          <div class="term-row"><span class="prompt">$</span> <span class="cmd">cat role.txt</span></div>
+          <div class="term-out hot">breaker</div>
+          <div class="term-row"><span class="prompt">$</span> <span class="cmd">date +%T</span></div>
+          <div class="term-out"><span id="clock">--:--:--</span></div>
+          <div class="term-row"><span class="prompt">$</span> <span class="cmd">ls writeups/</span></div>
+          <div class="term-out">01-email-normalization.md</div>
+          <div class="term-out">02-free-plan-premium.md</div>
+          <div class="term-row"><span class="prompt">$</span> <span class="term-cursor"></span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">01 / about</span>
+        <h2>The short <em>version</em></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>
+            I work on the part of a product that decides who gets in and what they can reach.
+            Identity, access, and the logic between them. I read how that decision is made, then
+            test where it holds and where it quietly doesn't. The bugs worth finding are rarely
+            the loud ones. They're the small assumption nobody checked.
+          </p>
+          <p>
+            My process is boring on purpose. Trace the flow, reproduce the gap, shrink it to the
+            smallest proof that still shows real impact. If it doesn't hold, it doesn't ship. If
+            it needs a chain, I write the chain down so a developer can follow it without guessing.
+          </p>
+          <p>
+            I'd rather send one clean report than ten maybes. What you get is <b>the requests, the
+            impact, and a fix I would accept in review.</b>
+          </p>
+        </div>
+
+        <aside class="notes reveal" aria-label="Field notes">
+          <p class="notes-title">// notes</p>
+          <ul class="notes-list">
+            <li>auth is trust issues with a status code.</li>
+            <li>the API believed the client. bold move.</li>
+            <li>read the flow, break the flow, log off.</li>
+            <li>no impact, no report. that's the whole personality.</li>
+          </ul>
+          <div class="notes-foot">
+            <span class="dot"></span> open to private programs
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">02 / work</span>
+        <h2>Selected writeups</h2>
+        <p class="lead">Two public bugs with the full flow, the impact, and the fix.</p>
+      </div>
+
+      <div class="work-list reveal">
+        <a class="work-row" href="https://medium.com/@bedtimexploit/zero-click-ato-how-a-single-accent-mark-led-to-account-takeovers-6335a965a448" target="_blank" rel="noopener">
+          <span class="work-num">01</span>
+          <div class="work-body">
+            <span class="work-tag">account takeover</span>
+            <h3>Zero-click ATO via email normalization</h3>
+            <p>One accent mark. Two accounts merged. Me, sitting in the second one. The email parser had opinions.</p>
+          </div>
+          <span class="work-go"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+        </a>
+
+        <a class="work-row" href="https://medium.com/@bedtimexploit/logic-over-locks-how-i-unlocked-premium-features-on-a-free-account-7e7859527fe5" target="_blank" rel="noopener">
+          <span class="work-num">02</span>
+          <div class="work-body">
+            <span class="work-tag">business logic</span>
+            <h3>Premium features on a free plan</h3>
+            <p>Didn't pick a lock. Told the API I was on the paid plan. It believed me.</p>
+          </div>
+          <span class="work-go"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="companies">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">03 / companies</span>
+        <h2>What I do</h2>
+        <p class="lead">Auth, access, and business logic, tested by hand.</p>
+      </div>
+
+      <div class="co-grid">
+        <div class="co-item reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg>
+          <div>
+            <h3>Auth and access review</h3>
+            <p>Login, sessions, JWT, OAuth, and the line between two tenants.</p>
+          </div>
+        </div>
+        <div class="co-item reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg>
+          <div>
+            <h3>Business logic</h3>
+            <p>Payment flows, quotas, trials, invites, and rules the UI enforces but the API does not.</p>
+          </div>
+        </div>
+        <div class="co-item reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-link"></use></svg>
+          <div>
+            <h3>API access control</h3>
+            <p>BOLA, IDOR, mass assignment, and endpoints that trust the client.</p>
+          </div>
+        </div>
+        <div class="co-item reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-fingerprint"></use></svg>
+          <div>
+            <h3>Account takeover chains</h3>
+            <p>Recovery, email change, and identity merge bugs that turn a small gap into a full account.</p>
+          </div>
+        </div>
+        <div class="co-item reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+          <div>
+            <h3>Pre-launch review</h3>
+            <p>A manual pass before the feature ships, with severity, evidence, and fixes.</p>
+          </div>
+        </div>
+        <div class="co-item reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>
+          <div>
+            <h3>Retest</h3>
+            <p>I check that the patch kills the bug and did not open a new one next door.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">04 / process</span>
+        <h2>How it runs</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <span class="step-num">01</span>
+          <h3>Send the target</h3>
+          <p>Drop the URL and a login. I work out where it breaks.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-num">02</span>
+          <h3>Test and record</h3>
+          <p>I work the flow, keep the requests, and write down what actually happened.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step-num">03</span>
+          <h3>Report and retest</h3>
+          <p>You get reproduction steps, real impact, and a fix I would accept as a dev. Then I retest it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-head reveal">
+        <div>
+          <span class="kicker">05 / contact</span>
+          <h2>Send the <em>target.</em></h2>
+        </div>
+        <p>Target, writeup question, or a feature that feels off. X and LinkedIn are fastest.</p>
+      </div>
+
+      <div class="contact-deck">
+        <a class="contact-tile reveal" href="https://hackerone.com/bedtimexploit" target="_blank" rel="noopener" style="--i:0">
+          <span class="tile-glow" aria-hidden="true"></span>
+          <svg class="tile-mark" aria-hidden="true"><use href="#i-shield"></use></svg>
+          <svg class="tile-icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+          <span class="tile-text"><b>HackerOne</b><small>@bedtimexploit</small></span>
+          <svg class="tile-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+        <a class="contact-tile reveal" href="https://bugcrowd.com/bedtimexploit" target="_blank" rel="noopener" style="--i:1">
+          <span class="tile-glow" aria-hidden="true"></span>
+          <svg class="tile-mark" aria-hidden="true"><use href="#i-bug"></use></svg>
+          <svg class="tile-icon" aria-hidden="true"><use href="#i-bug"></use></svg>
+          <span class="tile-text"><b>Bugcrowd</b><small>@bedtimexploit</small></span>
+          <svg class="tile-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+        <a class="contact-tile reveal" href="https://github.com/amenelsayedf" target="_blank" rel="noopener" style="--i:2">
+          <span class="tile-glow" aria-hidden="true"></span>
+          <svg class="tile-mark fill" aria-hidden="true"><use href="#i-github"></use></svg>
+          <svg class="tile-icon fill" aria-hidden="true"><use href="#i-github"></use></svg>
+          <span class="tile-text"><b>GitHub</b><small>@amenelsayedf</small></span>
+          <svg class="tile-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+        <a class="contact-tile reveal" href="https://linkedin.com/in/amenelsayed" target="_blank" rel="noopener" style="--i:3">
+          <span class="tile-glow" aria-hidden="true"></span>
+          <svg class="tile-mark fill" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+          <svg class="tile-icon fill" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+          <span class="tile-text"><b>LinkedIn</b><small>in/amenelsayed</small></span>
+          <svg class="tile-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+        <a class="contact-tile reveal" href="https://x.com/amenelsayed_" target="_blank" rel="noopener" style="--i:4">
+          <span class="tile-glow" aria-hidden="true"></span>
+          <svg class="tile-mark fill" aria-hidden="true"><use href="#i-x"></use></svg>
+          <svg class="tile-icon fill" aria-hidden="true"><use href="#i-x"></use></svg>
+          <span class="tile-text"><b>X</b><small>@amenelsayed_</small></span>
+          <svg class="tile-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+        <a class="contact-tile reveal" href="https://medium.com/@bedtimexploit" target="_blank" rel="noopener" style="--i:5">
+          <span class="tile-glow" aria-hidden="true"></span>
+          <svg class="tile-mark" aria-hidden="true"><use href="#i-book"></use></svg>
+          <svg class="tile-icon" aria-hidden="true"><use href="#i-book"></use></svg>
+          <span class="tile-text"><b>Medium</b><small>@bedtimexploit</small></span>
+          <svg class="tile-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="contact-foot reveal">
+        <span class="mono">// fastest reply: x or linkedin</span>
+        <a href="https://bedtimexploit.com/" target="_blank" rel="noopener">bedtimexploit.com <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>&copy; <span id="year">2026</span> Amen Elsayed</span>
+    <a href="https://bedtimexploit.com/">bedtimexploit.com</a>
+  </div>
+</footer>
+<button id="toTop" type="button" aria-label="Back to top">
+  <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+<script src="script.js" defer></script>
 </body>
 </html>
