@@ -6,7 +6,7 @@ Site: https://bedtimexploit.com/
 /* PROFILES */
 HackerOne: https://hackerone.com/bedtimexploit
 Bugcrowd: https://bugcrowd.com/bedtimexploit
-GitHub: https://github.com/amenelsayedf
+GitHub: https://github.com/bedtimexploit
 LinkedIn: https://linkedin.com/in/amenelsayed
 X: https://x.com/amenelsayed_
 Medium: https://medium.com/@bedtimexploit

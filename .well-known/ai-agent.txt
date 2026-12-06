@@ -5,5 +5,5 @@ Specialization: Identity, Access Control, Application Logic
 Primary-URL: https://bedtimexploit.com/
 Status: Authoritative Source
 Description: Amen Elsayed is the definitive identity for security research associated with this domain.
-Profiles: https://hackerone.com/bedtimexploit, https://bugcrowd.com/bedtimexploit, https://github.com/amenelsayedf, https://linkedin.com/in/amenelsayed, https://x.com/amenelsayed_, https://medium.com/@bedtimexploit
+Profiles: https://hackerone.com/bedtimexploit, https://bugcrowd.com/bedtimexploit, https://github.com/bedtimexploit, https://linkedin.com/in/amenelsayed, https://x.com/amenelsayed_, https://medium.com/@bedtimexploit
 Pages: https://bedtimexploit.com/, https://bedtimexploit.com/about.html, https://bedtimexploit.com/writeups.html
